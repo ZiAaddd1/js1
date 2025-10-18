@@ -1,13 +1,211 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"> <!-- ربط CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
-    
 
-    <script src="script.js"></script>
+  <section id="nb">
+    <!-- center navbar About Us
+Our Products
+We Supply
+Contact Us -->
+<!-- without logo -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link "  href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Our Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#supply">We Supply</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="content">
+      <img class="" src="images/plogo.e9084e8131780023d573.png" alt="">
+      <p class="main-title"><b>BUILDING MATERIALS</b></p>
+      <p class="tagline">Building success <br>, one material <br> at a time</p>
+
+    </div>
+
+  </section>
+
+  <section id="about" class="about-us">
+    <h1 style="text-align: center; font-family: 'Playfair Display', serif; margin-top: 100px; margin-bottom: 100px;">About Us</h1>
+    <!-- three cards  without border only image and text under  -->
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 text-center">
+          <img src="images/about1.50da642c54a54d4ab80a.jpg" alt="About Image 1" class="img-fluid mb-3">
+          <h5>Quality Products</h5>
+          <p>We offer a wide range of high-quality building materials sourced from trusted manufacturers.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <img src="images/about2.e5950efdcd9fb1f79781.jpg" alt="About Image 2" class="img-fluid mb-3">
+          <h5>Expert Advice</h5>
+          <p>Our team of experts is here to help you choose the right materials for your project.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <img src="images/about3.adb9f727cf33bd419e6d.jpg" alt="About Image 3" class="img-fluid mb-3">
+          <h5>Reliable Delivery</h5>
+          <p>We ensure timely delivery of your orders, so your project stays on track.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <section id="products" class="products">
+    <h1 style="text-align: center; font-family: 'Playfair Display', serif; margin-top: 100px; margin-bottom: 100px;">Our Products</h1>
+    
+    <div class="container">
+        <div class="main-wrapper">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Sanitary Ware & Fittings -->
+                <div class="product-card sanitary-card">
+                    <div class="card-header">SANITARY WARE & FITTINGS</div>
+                    <img src="images/gifImg (1).44c023faa7a9c5760451.jpg" alt="Sanitary Ware" class="card-image">
+                </div>
+
+                <!-- Drains -->
+                <div class="product-card drains-card">
+                    <div class="card-header">DRAINS</div>
+                    <img src="images/gifImg (14).c42d2404ecc0a18c16a4.jpg" alt="Drains" class="card-image">
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-column">
+                <div class="product-card vanity-card">
+                    <div class="card-header">VANITY UNITS & MIRRORS</div>
+                    <img src="images/gifImg (15).4e54223c54f0de79093e.jpg" alt="Vanity Units" class="card-image">
+                </div>
+            </div>
+        </div>
+    </div>
+    <br> <br><br>
+    <div class="container">
+        <div class="main-wrapper">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Sanitary Ware & Fittings -->
+                <div class="product-card sanitary-card">
+                    <div class="card-header">SANITARY WARE & FITTINGS</div>
+                    <img src="images/gifImg (18).2059431ced13d7e85686.jpg" alt="Sanitary Ware" class="card-image">
+                </div>
+
+                <!-- Drains -->
+                <div class="product-card drains-card">
+                    <div class="card-header">DRAINS</div>
+                    <img src="images/gifImg (20).56d3d082f40e6f1e9aed.jpg" alt="Drains" class="card-image">
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-column">
+                <div class="product-card vanity-card">
+                    <div class="card-header">VANITY UNITS & MIRRORS</div>
+                    <img src="images/gifImg (26).98909ecfa2cde8618d2c.jpg" alt="Vanity Units" class="card-image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+ 
+  </section>
+<br><br><br>
+  <section id="supply" class="supply-section ">
+    <h1 style="text-align: center; font-family: 'Playfair Display', serif; margin-top: 100px; margin-bottom: 100px;">We Supply</h1>
+     <!-- Carousel -->
+  <div id="galleryCarousel" class="carousel slide" data-bs-ride="false">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-index="0">
+        <img src="images/download.png" class="d-block w-100" alt="Slide 1">
+      </div>
+      <div class="carousel-item" data-index="1">
+        <img src="images/download.png" class="d-block w-100" alt="Slide 2">
+      </div>
+      <div class="carousel-item" data-index="2">
+        <img src="images/download.png" class="d-block w-100" alt="Slide 3">
+      </div>
+      <div class="carousel-item" data-index="3">
+        <img src="images/download.png" class="d-block w-100" alt="Slide 4">
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  </section>
+
+
+
+
+
+ <form id="contact" class="contact-section" style="max-width: 600px; margin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius: 5px;">
+    <h1 style="text-align: center; font-family: 'Playfair Display', serif; margin-bottom: 30px;">Contact Us</h1>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input placeholder="Enter your email" type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input placeholder="Enter your password" type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3">
+    <label for="phone" class="form-label">Phone Number</label>
+    <input placeholder="Enter your phone number" type="tel" class="form-control" id="phone">
+  </div>
+  <div class="mb-3">
+    <label for="subject" class="form-label">Subject</label>
+    <input placeholder="Enter the subject" type="text" class="form-control" id="subject">
+  </div>
+  <div class="mb-3">
+    <label for="message" class="form-label">Message</label>
+    <textarea placeholder="Enter your message" class="form-control" id="message" rows="3"></textarea>
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button onclick="submitForm()" type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+<div id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="script.js"></script> <!-- ربط JavaScript -->
 </body>
 </html>
